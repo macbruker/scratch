@@ -5,3 +5,7 @@ minimumReleaseAgeExclude:
   - '@11ty/nunjucks@3.3.0'
   - argparse@3.0.3
   - markdown-it@15.0.3
+overrides:
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  js-yaml@>=4.0.0 <4.3.2: ^4.3.2
+  ws@>=8.0.0 <8.23.0: ^8.23.0
