@@ -1,6 +1,5 @@
 import markdownIt from 'markdown-it'
-import htmlMinifier from 'html-minifier-terser'
-import compression from 'compression'
+import htmlMinifier from 'html-minifier'
 import { transform } from 'lightningcss'
 import { EleventyHtmlBasePlugin } from '@11ty/eleventy'
 
@@ -84,19 +83,11 @@ export default function (eleventyConfig) {
     ],
   })
 
-  eleventyConfig.setDataDeepMerge(true)
-
   eleventyConfig.setServerOptions({
     enabled: true,
     showVersion: true,
-    // port: 8888,
-    middleware: [
-      // function compression(req, res, next) {
-      //   res.writeHead(200, { "content-type": "text/html" });
-      //   res.end();
-      //   next();
-      // },
-    ],
+    port: 8080,
+    middleware: [],
   })
 
   return {
