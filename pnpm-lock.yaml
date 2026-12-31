@@ -200,8 +200,8 @@ importers:
         specifier: ^1.8.2
         version: 1.8.2
       html-minifier:
-        specifier: ^5.5.3
-        version: 5.5.3
+        specifier: ^5.6.4
+        version: 5.6.4
       lightningcss:
         specifier: ^1.33.0
         version: 1.33.0
@@ -525,8 +525,8 @@ packages:
     resolution: {integrity: sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==}
     engines: {node: '>= 0.8'}
 
-  html-minifier@5.5.3:
-    resolution: {integrity: sha512-HCnxcoAiGX7gNEaaZoqoc0uiPPfbv6moWEQxUq1XN5oeiEk4b1+oieMfxEtjPBkaLb/KVjhfxIYDH9b02KY22Q==}
+  html-minifier@5.6.4:
+    resolution: {integrity: sha512-HhnY1O8Ln33RjLm6mZkMcTXBD2CKO5DSbaiCVnAfJyvtM6xLwCwuzyPFztWeORaGIp8fYVojhHl3vYQbPBCsgQ==}
     engines: {node: '>=22.13'}
     hasBin: true
     peerDependencies:
@@ -1267,7 +1267,7 @@ snapshots:
 
   fresh@2.0.0: {}
 
-  html-minifier@5.5.3:
+  html-minifier@5.6.4:
     dependencies:
       acorn: 8.19.2
       commander: 15.1.0
@@ -1557,7 +1557,7 @@ snapshots:
   terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
-      acorn: 8.16.0
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
